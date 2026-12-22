@@ -1,0 +1,84 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "Super Admin MDM",
+            "username": "superadmin",
+            "email": "superadmin@putraharapan.sch.id",
+            "role": "superadmin",
+            "is_aktif": true,
+            "unit_id": null,
+            "unit": null,
+            "karyawan_id": null,
+            "karyawan": null,
+            "siswa_id": null,
+            "orang_tua_id": null
+        },
+        {
+            "id": 2,
+            "name": "Operator MDM",
+            "username": "operator",
+            "email": "operator@putraharapan.sch.id",
+            "role": "operator",
+            "is_aktif": true,
+            "unit_id": null,
+            "unit": null,
+            "karyawan_id": null,
+            "karyawan": null,
+            "siswa_id": null,
+            "orang_tua_id": null
+        },
+        {
+            "id": 500,
+            "name": "Raka Pratama",
+            "username": "0091234567",
+            "email": "0091234567@siswa.putraharapan.sch.id",
+            "role": "siswa",
+            "is_aktif": true,
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "karyawan_id": null,
+            "karyawan": null,
+            "siswa_id": 500,
+            "orang_tua_id": null
+        },
+        {
+            "id": 600,
+            "name": "Bapak Suparman",
+            "username": "ortu.suparman",
+            "email": "suparman@example.com",
+            "role": "orang_tua",
+            "is_aktif": true,
+            "unit_id": null,
+            "unit": null,
+            "karyawan_id": null,
+            "karyawan": null,
+            "siswa_id": null,
+            "orang_tua_id": 600
+        },
+        {
+            "id": 700,
+            "name": "Pegawai Terhapus",
+            "username": "terhapus",
+            "email": "terhapus@putraharapan.sch.id",
+            "role": "staf",
+            "is_aktif": true,
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "karyawan_id": 99,
+            "karyawan": null,
+            "siswa_id": null,
+            "orang_tua_id": null
+        }
+    ]
+}

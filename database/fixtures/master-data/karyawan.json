@@ -1,0 +1,614 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "nip": "197102082006021001",
+            "nuptk": "1234567890000001",
+            "nama": "Bambang Santoso, M.Pd.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1981-02-11",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "role": "guru",
+            "roles": [
+                "guru",
+                "kepala_sekolah"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000001",
+            "email": "pegawai1@putraharapan.sch.id",
+            "tanggal_masuk": "2010-07-15",
+            "is_aktif": true
+        },
+        {
+            "id": 2,
+            "nip": "197203152007011002",
+            "nuptk": "1234567890000002",
+            "nama": "Nur Aini, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1982-03-12",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000002",
+            "email": "pegawai2@putraharapan.sch.id",
+            "tanggal_masuk": "2015-07-13",
+            "is_aktif": true
+        },
+        {
+            "id": 3,
+            "nip": "197304222008021003",
+            "nuptk": "1234567890000003",
+            "nama": "Dewi Lestari, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1983-04-13",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "kontrak",
+            "telepon": "081200000003",
+            "email": "pegawai3@putraharapan.sch.id",
+            "tanggal_masuk": "2026-03-02",
+            "is_aktif": true
+        },
+        {
+            "id": 4,
+            "nip": "197405012009011004",
+            "nuptk": null,
+            "nama": "Agus Prasetyo",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1984-05-14",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "role": "staf",
+            "roles": [
+                "staf"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000004",
+            "email": "pegawai4@putraharapan.sch.id",
+            "tanggal_masuk": "2018-01-08",
+            "is_aktif": true
+        },
+        {
+            "id": 5,
+            "nip": "197506082010021005",
+            "nuptk": null,
+            "nama": "Siti Rahma",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1985-06-15",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "role": "staf",
+            "roles": [
+                "staf"
+            ],
+            "status_kepegawaian": "kontrak",
+            "telepon": "081200000005",
+            "email": "pegawai5@putraharapan.sch.id",
+            "tanggal_masuk": "2019-07-01",
+            "is_aktif": false
+        },
+        {
+            "id": 6,
+            "nip": "197607152011011006",
+            "nuptk": "1234567890000006",
+            "nama": "Drs. Hendro Wibowo, M.M.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1986-07-16",
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "role": "guru",
+            "roles": [
+                "guru",
+                "kepala_sekolah"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000006",
+            "email": "pegawai6@putraharapan.sch.id",
+            "tanggal_masuk": "2008-07-14",
+            "is_aktif": true
+        },
+        {
+            "id": 7,
+            "nip": "197708222012021007",
+            "nuptk": "1234567890000007",
+            "nama": "Nur Hidayah, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1987-08-17",
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000007",
+            "email": "pegawai7@putraharapan.sch.id",
+            "tanggal_masuk": "2014-07-14",
+            "is_aktif": true
+        },
+        {
+            "id": 8,
+            "nip": "197809012013011008",
+            "nuptk": "1234567890000008",
+            "nama": "Ahmad Fadli, S.Pd.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1988-09-18",
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000008",
+            "email": "pegawai8@putraharapan.sch.id",
+            "tanggal_masuk": "2016-07-18",
+            "is_aktif": true
+        },
+        {
+            "id": 9,
+            "nip": "197910082014021009",
+            "nuptk": null,
+            "nama": "Rudi Hartono",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1989-01-10",
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "role": "staf",
+            "roles": [
+                "staf"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000009",
+            "email": "pegawai9@putraharapan.sch.id",
+            "tanggal_masuk": "2017-02-01",
+            "is_aktif": true
+        },
+        {
+            "id": 10,
+            "nip": "198011152015011010",
+            "nuptk": "1234567890000010",
+            "nama": "Yuni Kartika, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1990-02-11",
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "role": "staf",
+            "roles": [
+                "staf",
+                "guru"
+            ],
+            "status_kepegawaian": "kontrak",
+            "telepon": "081200000010",
+            "email": "pegawai10@putraharapan.sch.id",
+            "tanggal_masuk": "2021-07-12",
+            "is_aktif": true
+        },
+        {
+            "id": 11,
+            "nip": "198112222016021011",
+            "nuptk": "1234567890000011",
+            "nama": "Dr. Tri Wulandari, M.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1991-03-12",
+            "unit_id": 5,
+            "unit": {
+                "id": 5,
+                "kode_unit": "SMA",
+                "nama_unit": "SMA Putra Harapan",
+                "jenjang": "SMA"
+            },
+            "role": "guru",
+            "roles": [
+                "guru",
+                "kepala_sekolah"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000011",
+            "email": "pegawai11@putraharapan.sch.id",
+            "tanggal_masuk": "2009-07-13",
+            "is_aktif": true
+        },
+        {
+            "id": 12,
+            "nip": "198201012017011012",
+            "nuptk": "1234567890000012",
+            "nama": "Hendra Gunawan, S.Pd.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1992-04-13",
+            "unit_id": 5,
+            "unit": {
+                "id": 5,
+                "kode_unit": "SMA",
+                "nama_unit": "SMA Putra Harapan",
+                "jenjang": "SMA"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000012",
+            "email": "pegawai12@putraharapan.sch.id",
+            "tanggal_masuk": "2013-07-15",
+            "is_aktif": true
+        },
+        {
+            "id": 13,
+            "nip": null,
+            "nuptk": "1234567890000013",
+            "nama": "Lina Marlina, S.Si.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1993-05-14",
+            "unit_id": 5,
+            "unit": {
+                "id": 5,
+                "kode_unit": "SMA",
+                "nama_unit": "SMA Putra Harapan",
+                "jenjang": "SMA"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "honorer",
+            "telepon": "081200000013",
+            "email": "pegawai13@putraharapan.sch.id",
+            "tanggal_masuk": "2022-07-18",
+            "is_aktif": true
+        },
+        {
+            "id": 14,
+            "nip": "198403152019011014",
+            "nuptk": null,
+            "nama": "Sri Mulyani, S.E.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1994-06-15",
+            "unit_id": 5,
+            "unit": {
+                "id": 5,
+                "kode_unit": "SMA",
+                "nama_unit": "SMA Putra Harapan",
+                "jenjang": "SMA"
+            },
+            "role": "staf",
+            "roles": [
+                "staf"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000014",
+            "email": "pegawai14@putraharapan.sch.id",
+            "tanggal_masuk": "2012-03-01",
+            "is_aktif": true
+        },
+        {
+            "id": 15,
+            "nip": "198504222005021015",
+            "nuptk": "1234567890000015",
+            "nama": "Siti Nurhaliza, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1980-07-16",
+            "unit_id": 1,
+            "unit": {
+                "id": 1,
+                "kode_unit": "PG",
+                "nama_unit": "Playgroup Putra Harapan",
+                "jenjang": "PG"
+            },
+            "role": "guru",
+            "roles": [
+                "guru",
+                "kepala_sekolah"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000015",
+            "email": "pegawai15@putraharapan.sch.id",
+            "tanggal_masuk": "2011-07-11",
+            "is_aktif": true
+        },
+        {
+            "id": 16,
+            "nip": "198605012006011016",
+            "nuptk": "1234567890000016",
+            "nama": "Wulan Sari, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1981-08-17",
+            "unit_id": 1,
+            "unit": {
+                "id": 1,
+                "kode_unit": "PG",
+                "nama_unit": "Playgroup Putra Harapan",
+                "jenjang": "PG"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "kontrak",
+            "telepon": "081200000016",
+            "email": "pegawai16@putraharapan.sch.id",
+            "tanggal_masuk": "2020-07-13",
+            "is_aktif": true
+        },
+        {
+            "id": 17,
+            "nip": "198706082007021017",
+            "nuptk": "1234567890000017",
+            "nama": "Rina Wijayanti, S.Pd.AUD.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1982-09-18",
+            "unit_id": 2,
+            "unit": {
+                "id": 2,
+                "kode_unit": "TK",
+                "nama_unit": "TK Putra Harapan",
+                "jenjang": "TK"
+            },
+            "role": "guru",
+            "roles": [
+                "guru",
+                "kepala_sekolah"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000017",
+            "email": "pegawai17@putraharapan.sch.id",
+            "tanggal_masuk": "2012-07-16",
+            "is_aktif": true
+        },
+        {
+            "id": 18,
+            "nip": "198807152008011018",
+            "nuptk": "1234567890000018",
+            "nama": "Fitri Handayani, S.Pd.",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1983-01-10",
+            "unit_id": 2,
+            "unit": {
+                "id": 2,
+                "kode_unit": "TK",
+                "nama_unit": "TK Putra Harapan",
+                "jenjang": "TK"
+            },
+            "role": "guru",
+            "roles": [
+                "guru"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000018",
+            "email": "pegawai18@putraharapan.sch.id",
+            "tanggal_masuk": "2017-07-17",
+            "is_aktif": true
+        },
+        {
+            "id": 19,
+            "nip": "198908222009021019",
+            "nuptk": "1234567890000019",
+            "nama": "Ustadz Ahmad Fauzi, Lc., M.A.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1984-02-11",
+            "unit_id": 6,
+            "unit": {
+                "id": 6,
+                "kode_unit": "BOARDING",
+                "nama_unit": "Boarding School Putra Harapan",
+                "jenjang": "BOARDING"
+            },
+            "role": "guru",
+            "roles": [
+                "guru",
+                "kepala_sekolah",
+                "musyrif"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000019",
+            "email": "pegawai19@putraharapan.sch.id",
+            "tanggal_masuk": "2015-07-13",
+            "is_aktif": true
+        },
+        {
+            "id": 20,
+            "nip": "199009012010011020",
+            "nuptk": "1234567890000020",
+            "nama": "Ustadz Hasan Basri, M.Pd.I.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1985-03-12",
+            "unit_id": 6,
+            "unit": {
+                "id": 6,
+                "kode_unit": "BOARDING",
+                "nama_unit": "Boarding School Putra Harapan",
+                "jenjang": "BOARDING"
+            },
+            "role": "musyrif",
+            "roles": [
+                "musyrif",
+                "guru"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000020",
+            "email": "pegawai20@putraharapan.sch.id",
+            "tanggal_masuk": "2018-07-16",
+            "is_aktif": true
+        },
+        {
+            "id": 21,
+            "nip": "199110082011021021",
+            "nuptk": null,
+            "nama": "Ustadzah Aisyah Rahmawati",
+            "jenis_kelamin": "P",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1986-04-13",
+            "unit_id": 6,
+            "unit": {
+                "id": 6,
+                "kode_unit": "BOARDING",
+                "nama_unit": "Boarding School Putra Harapan",
+                "jenjang": "BOARDING"
+            },
+            "role": "musyrif",
+            "roles": [
+                "musyrif"
+            ],
+            "status_kepegawaian": "kontrak",
+            "telepon": "081200000021",
+            "email": "pegawai21@putraharapan.sch.id",
+            "tanggal_masuk": "2023-07-17",
+            "is_aktif": true
+        },
+        {
+            "id": 22,
+            "nip": "199211152012011022",
+            "nuptk": null,
+            "nama": "Joko Susilo, S.IP.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1987-05-14",
+            "unit_id": 6,
+            "unit": {
+                "id": 6,
+                "kode_unit": "BOARDING",
+                "nama_unit": "Boarding School Putra Harapan",
+                "jenjang": "BOARDING"
+            },
+            "role": "pustakawan",
+            "roles": [
+                "pustakawan",
+                "staf"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000022",
+            "email": "pegawai22@putraharapan.sch.id",
+            "tanggal_masuk": "2016-01-04",
+            "is_aktif": true
+        },
+        {
+            "id": 23,
+            "nip": "199312222013021023",
+            "nuptk": null,
+            "nama": "H. Muhammad Ridwan, M.Si.",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1988-06-15",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "role": "ketua_yayasan",
+            "roles": [
+                "ketua_yayasan"
+            ],
+            "status_kepegawaian": "tetap",
+            "telepon": "081200000023",
+            "email": "pegawai23@putraharapan.sch.id",
+            "tanggal_masuk": "2005-01-03",
+            "is_aktif": true
+        },
+        {
+            "id": 24,
+            "nip": null,
+            "nuptk": null,
+            "nama": "Budi Santoso",
+            "jenis_kelamin": "L",
+            "tempat_lahir": "Purwokerto",
+            "tanggal_lahir": "1989-07-16",
+            "unit_id": 5,
+            "unit": {
+                "id": 5,
+                "kode_unit": "SMA",
+                "nama_unit": "SMA Putra Harapan",
+                "jenjang": "SMA"
+            },
+            "role": "staf",
+            "roles": [
+                "staf"
+            ],
+            "status_kepegawaian": "honorer",
+            "telepon": "081200000024",
+            "email": "pegawai24@putraharapan.sch.id",
+            "tanggal_masuk": "2024-08-01",
+            "is_aktif": true
+        }
+    ]
+}

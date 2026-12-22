@@ -1,0 +1,52 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "kode_unit": "PG",
+            "nama_unit": "Playgroup Putra Harapan",
+            "jenjang": "PG",
+            "kepala_sekolah": "Siti Nurhaliza, S.Pd.",
+            "is_aktif": true
+        },
+        {
+            "id": 2,
+            "kode_unit": "TK",
+            "nama_unit": "TK Putra Harapan",
+            "jenjang": "TK",
+            "kepala_sekolah": "Rina Wijayanti, S.Pd.AUD.",
+            "is_aktif": true
+        },
+        {
+            "id": 3,
+            "kode_unit": "SD",
+            "nama_unit": "SD Putra Harapan",
+            "jenjang": "SD",
+            "kepala_sekolah": "Bambang Santoso, M.Pd.",
+            "is_aktif": true
+        },
+        {
+            "id": 4,
+            "kode_unit": "SMP",
+            "nama_unit": "SMP Putra Harapan",
+            "jenjang": "SMP",
+            "kepala_sekolah": "Drs. Hendro Wibowo, M.M.",
+            "is_aktif": true
+        },
+        {
+            "id": 5,
+            "kode_unit": "SMA",
+            "nama_unit": "SMA Putra Harapan",
+            "jenjang": "SMA",
+            "kepala_sekolah": "Dr. Tri Wulandari, M.Pd.",
+            "is_aktif": true
+        },
+        {
+            "id": 6,
+            "kode_unit": "BOARDING",
+            "nama_unit": "Boarding School Putra Harapan",
+            "jenjang": "BOARDING",
+            "kepala_sekolah": "Ustadz Ahmad Fauzi, Lc., M.A.",
+            "is_aktif": true
+        }
+    ]
+}

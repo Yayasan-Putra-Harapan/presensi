@@ -1,0 +1,312 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "kode_bangunan": "GDG-PG",
+            "nama_bangunan": "Gedung Ceria Playgroup",
+            "unit_id": 1,
+            "unit": {
+                "id": 1,
+                "kode_unit": "PG",
+                "nama_unit": "Playgroup Putra Harapan",
+                "jenjang": "PG"
+            },
+            "jumlah_lantai": 1,
+            "latitude": -7.4238,
+            "longitude": 109.2283,
+            "area": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            109.228,
+                            -7.4236
+                        ],
+                        [
+                            109.2286,
+                            -7.4236
+                        ],
+                        [
+                            109.2286,
+                            -7.424
+                        ],
+                        [
+                            109.228,
+                            -7.424
+                        ],
+                        [
+                            109.228,
+                            -7.4236
+                        ]
+                    ]
+                ]
+            },
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 2,
+            "kode_bangunan": "GDG-TK",
+            "nama_bangunan": "Gedung Pelangi TK",
+            "unit_id": 2,
+            "unit": {
+                "id": 2,
+                "kode_unit": "TK",
+                "nama_unit": "TK Putra Harapan",
+                "jenjang": "TK"
+            },
+            "jumlah_lantai": 2,
+            "latitude": -7.4238,
+            "longitude": 109.2291,
+            "area": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            109.2288,
+                            -7.4236
+                        ],
+                        [
+                            109.2294,
+                            -7.4236
+                        ],
+                        [
+                            109.2294,
+                            -7.424
+                        ],
+                        [
+                            109.2288,
+                            -7.424
+                        ],
+                        [
+                            109.2288,
+                            -7.4236
+                        ]
+                    ]
+                ]
+            },
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 3,
+            "kode_bangunan": "GDG-SD-A",
+            "nama_bangunan": "Gedung Utama SD (Aisyah)",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "jumlah_lantai": 3,
+            "latitude": -7.42405,
+            "longitude": 109.23,
+            "area": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            109.2296,
+                            -7.4238
+                        ],
+                        [
+                            109.2304,
+                            -7.4238
+                        ],
+                        [
+                            109.2304,
+                            -7.4243
+                        ],
+                        [
+                            109.2296,
+                            -7.4243
+                        ],
+                        [
+                            109.2296,
+                            -7.4238
+                        ]
+                    ]
+                ]
+            },
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 4,
+            "kode_bangunan": "GDG-SD-B",
+            "nama_bangunan": "Gedung Penunjang SD (Ali bin Abi Thalib)",
+            "unit_id": 3,
+            "unit": {
+                "id": 3,
+                "kode_unit": "SD",
+                "nama_unit": "SD Putra Harapan",
+                "jenjang": "SD"
+            },
+            "jumlah_lantai": 2,
+            "latitude": null,
+            "longitude": null,
+            "area": null,
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 5,
+            "kode_bangunan": "GDG-SMP",
+            "nama_bangunan": "Gedung Terpadu SMP (Umar bin Khattab)",
+            "unit_id": 4,
+            "unit": {
+                "id": 4,
+                "kode_unit": "SMP",
+                "nama_unit": "SMP Putra Harapan",
+                "jenjang": "SMP"
+            },
+            "jumlah_lantai": 3,
+            "latitude": -7.42605,
+            "longitude": 109.2296,
+            "area": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            109.2292,
+                            -7.4258
+                        ],
+                        [
+                            109.23,
+                            -7.4258
+                        ],
+                        [
+                            109.23,
+                            -7.4263
+                        ],
+                        [
+                            109.2292,
+                            -7.4263
+                        ],
+                        [
+                            109.2292,
+                            -7.4258
+                        ]
+                    ]
+                ]
+            },
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 6,
+            "kode_bangunan": "GDG-SMA",
+            "nama_bangunan": "Gedung Sains & Humaniora SMA",
+            "unit_id": 5,
+            "unit": {
+                "id": 5,
+                "kode_unit": "SMA",
+                "nama_unit": "SMA Putra Harapan",
+                "jenjang": "SMA"
+            },
+            "jumlah_lantai": 4,
+            "latitude": -7.425,
+            "longitude": 109.2302,
+            "area": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            109.2292,
+                            -7.4247
+                        ],
+                        [
+                            109.2312,
+                            -7.4247
+                        ],
+                        [
+                            109.2312,
+                            -7.4251
+                        ],
+                        [
+                            109.23,
+                            -7.4251
+                        ],
+                        [
+                            109.23,
+                            -7.4255
+                        ],
+                        [
+                            109.2292,
+                            -7.4255
+                        ],
+                        [
+                            109.2292,
+                            -7.4247
+                        ]
+                    ]
+                ]
+            },
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 7,
+            "kode_bangunan": "GDG-ASR-PA",
+            "nama_bangunan": "Kompleks Asrama Putra (Thoriq bin Ziyad)",
+            "unit_id": 6,
+            "unit": {
+                "id": 6,
+                "kode_unit": "BOARDING",
+                "nama_unit": "Boarding School Putra Harapan",
+                "jenjang": "BOARDING"
+            },
+            "jumlah_lantai": 3,
+            "latitude": -7.42675,
+            "longitude": 109.23085,
+            "area": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            109.2305,
+                            -7.4265
+                        ],
+                        [
+                            109.2312,
+                            -7.4265
+                        ],
+                        [
+                            109.2312,
+                            -7.427
+                        ],
+                        [
+                            109.2305,
+                            -7.427
+                        ],
+                        [
+                            109.2305,
+                            -7.4265
+                        ]
+                    ]
+                ]
+            },
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        },
+        {
+            "id": 8,
+            "kode_bangunan": "GDG-ASR-PI",
+            "nama_bangunan": "Kompleks Asrama Putri (Khadijah)",
+            "unit_id": 6,
+            "unit": {
+                "id": 6,
+                "kode_unit": "BOARDING",
+                "nama_unit": "Boarding School Putra Harapan",
+                "jenjang": "BOARDING"
+            },
+            "jumlah_lantai": 3,
+            "latitude": null,
+            "longitude": null,
+            "area": null,
+            "kondisi": "baik",
+            "keterangan": "Gedung operasional aktif"
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file"/>
+        <env name="BCRYPT_ROUNDS" value="4"/>
+        <env name="BROADCAST_CONNECTION" value="null"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="DB_CONNECTION" value="mysql"/>
+        <env name="DB_DATABASE" value="presensi_test"/>
+        <env name="DB_URL" value=""/>
+        <env name="MAIL_MAILER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="PULSE_ENABLED" value="false"/>
+        <env name="TELESCOPE_ENABLED" value="false"/>
+        <env name="NIGHTWATCH_ENABLED" value="false"/>
+        <!-- Master Data: test memakai klien HTTP + Http::fake(), tidak pernah ke server sungguhan. -->
+        <env name="INERTIA_SSR_ENABLED" value="false"/>
+        <env name="MDM_DRIVER" value="http"/>
+        <env name="MDM_API_BASE_URL" value="https://mdm.test/api/v1"/>
+        <env name="MDM_API_TOKEN" value="token-presensi-uji"/>
+        <env name="PRESENSI_MULAI" value=""/>
+        <env name="PRESENSI_TOLERANSI_METER" value="0"/>
+        <env name="PRESENSI_AKURASI_MAKS_METER" value=""/>
+        <env name="KEUANGAN_TOKEN" value="token-keuangan-uji"/>
+        <env name="BI_DASHBOARD_TOKEN" value="token-bi-uji"/>
+        <env name="ML_SERVICE_URL" value="http://ml.test"/>
+        <env name="ML_SERVICE_TOKEN" value="token-ml-uji"/>
+        <env name="DETEKSI_SAMPEL_TINJAUAN" value="0.05"/>
+        <env name="TITIP_ABSEN_JARAK_METER" value="2"/>
+        <env name="TITIP_ABSEN_SELISIH_DETIK" value="60"/>
+    </php>
+</phpunit>
